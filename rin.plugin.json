@@ -1,0 +1,26 @@
+{
+  "manifestVersion": 2,
+  "id": "essays",
+  "kind": "plugin",
+  "name": "Essays",
+  "version": "1.0.0",
+  "author": "wbwm",
+  "description": "Reading essays page with groups, albums, labels, authors, waterfall layout, likes and comments",
+  "i18n": {
+    "zh-CN": { "name": "随笔", "description": "阅读随笔：分组、专辑、标签、作者、瀑布流列表、点赞与评论" },
+    "zh-TW": { "name": "隨筆", "description": "閱讀隨筆：分組、專輯、標籤、作者、瀑布流列表、點讚與評論" },
+    "ja": { "name": "随筆", "description": "読書随筆：グループ・アルバム・ラベル・著者・ウォーターフォール表示・いいね・コメント" },
+    "en": { "name": "Essays", "description": "Reading essays page with groups, albums, labels, authors, waterfall layout, likes and comments" }
+  },
+  "defaultEnabled": true,
+  "affectsPublicSite": true,
+  "workerRoutes": ["/essays/", "/en/essays/"],
+  "server": "./src/server.ts",
+  "ssr": "./src/ssr.tsx",
+  "admin": "./src/admin.ts",
+  "migrations": "./src/migrations.ts",
+  "serverCapabilities": {
+    "routes": ["/v1/essays", "/v1/admin/essays"],
+    "publicReadRoutes": ["/v1/essays"]
+  }
+}
