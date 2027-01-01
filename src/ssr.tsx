@@ -17,10 +17,10 @@ import {
 import { parsePositiveInt } from "./server/types.ts";
 
 const NAV_LABEL: Record<string, string> = {
-  "zh-CN": "随笔",
-  "zh-TW": "隨筆",
-  ja: "随筆",
-  en: "Essays",
+  "zh-CN": "阅读随笔",
+  "zh-TW": "閱讀隨筆",
+  ja: "読書随筆",
+  en: "Reading Essays",
 };
 
 const PAGE_SIZE = 20;
